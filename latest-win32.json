@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.5",
-    "published":  "2026-09-02T11:50:09Z",
-    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.0.5/DeskGroups-1.0.5-win32.zip",
-    "sha256":  "efa0a017af7dc66215cb32833f320a4756932b29d234b10ea71cd2cba24aa0de",
-    "size":  1067555,
-    "notes":  "DeskGroups 1.0.5\n\n- O menu de contexto da área de trabalho volta a abrir quando os ícones\n  nativos estão ocultos: a ocultação passa a usar o comando nativo do\n  shell, que esconde só os ícones e mantém a área de trabalho clicável.\n- Os grupos acompanham o monitor quando a configuração de telas muda\n  (troca do monitor principal, resolução, tela conectada ou removida).\n"
+    "version":  "1.1.4",
+    "published":  "2026-12-13T23:09:20Z",
+    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.4/DeskGroups-1.1.4-win32.zip",
+    "sha256":  "1996ee477f21f0bb15060ece81f8e46a119dd7cd5e58c21e43e56900f3e7e051",
+    "size":  90718303,
+    "notes":  "A atualização instala o DeskAssistant junto com o DeskGroups nas instalações existentes do Windows de 64 bits. Na primeira instalação do assistente, ele é configurado para iniciar com o Windows. Atualizações seguintes respeitam a preferência de inicialização.\n\nA versão reúne as melhorias de agrupamento, temas claro e escuro, menus com ícones, painel de utilidades e integração com agendas.\n"
 }

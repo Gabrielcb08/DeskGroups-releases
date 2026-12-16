@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.4",
-    "published":  "2026-12-13T23:09:20Z",
-    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.4/DeskGroups-1.1.4-win32.zip",
-    "sha256":  "1996ee477f21f0bb15060ece81f8e46a119dd7cd5e58c21e43e56900f3e7e051",
-    "size":  90718303,
-    "notes":  "A atualização instala o DeskAssistant junto com o DeskGroups nas instalações existentes do Windows de 64 bits. Na primeira instalação do assistente, ele é configurado para iniciar com o Windows. Atualizações seguintes respeitam a preferência de inicialização.\n\nA versão reúne as melhorias de agrupamento, temas claro e escuro, menus com ícones, painel de utilidades e integração com agendas.\n"
+    "version":  "1.1.5",
+    "published":  "2026-12-16T10:06:58Z",
+    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.5/DeskGroups-1.1.5-win32.zip",
+    "sha256":  "57f4b248fad301178a4b624bf6fb4826eab8a44f4dc79473d4876cad4a5f611a",
+    "size":  90717641,
+    "notes":  "Atualiza a identidade visual do instalador, incluindo o ícone de download e as telas de instalação. O DeskAssistant recebe um botão flutuante sem a dica que cobria a animação.\n"
 }

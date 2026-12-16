@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.8",
-    "published":  "2026-12-16T11:21:03Z",
-    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.8/DeskGroups-1.1.8-win32.zip",
-    "sha256":  "4d3b8c64120779ddad3496bfd122c97df5e7803cf3fdcd08588affe8bf7c714d",
-    "size":  90727713,
-    "notes":  "- Exibe os grupos na área de trabalho da sessão completa de Área de Trabalho Remota do Windows.\n- Adiciona o diagnóstico dos grupos ao menu da bandeja.\n- Atualiza o DeskAssistant junto com o DeskGroups, melhora o recolhimento durante o acesso remoto e aproxima o texto da lupa no campo de busca.\n"
+    "version":  "1.1.9",
+    "published":  "2026-12-16T16:56:32Z",
+    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.9/DeskGroups-1.1.9-win32.zip",
+    "sha256":  "14cc6c0c91b8dbb3d125749a3c8dda4c32a3549bc0863c95a026150df7487d55",
+    "size":  110930512,
+    "notes":  "- Corrige os grupos invisíveis nas sessões completas de Área de Trabalho Remota. Os cartões ficam acima da área de trabalho e abaixo das janelas de aplicativos.\n- Acelera a geração do instalador e do pacote de atualização.\n"
 }

@@ -47,6 +47,12 @@
       "title": "Atualizações pela bandeja",
       "description": "Consulte novas versões e instale a atualização do DeskGroups e do assistente pelo aplicativo.",
       "icon": "update"
+    },
+    {
+      "id": "titulos-dos-grupos",
+      "title": "Títulos dos grupos",
+      "description": "Escolha onde o título aparece em cada grupo ou oculte todos os títulos pelo menu da bandeja.",
+      "icon": "theme"
     }
   ]
 }

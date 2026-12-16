@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.5",
-    "published":  "2026-12-16T10:21:53Z",
-    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.5/DeskGroups-1.1.5-win64.zip",
-    "sha256":  "041f9c06363dbd7b34f8844edc48c33632a70c3443d71b9e228ecc34486c3fe0",
-    "size":  91784592,
-    "notes":  "Atualiza a identidade visual do instalador, incluindo o ícone de download e as telas de instalação. O DeskAssistant recebe um botão flutuante sem a dica que cobria a animação.\n"
+    "version":  "1.1.6",
+    "published":  "2026-12-16T10:33:31Z",
+    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.6/DeskGroups-1.1.6-win64.zip",
+    "sha256":  "4f2c84c5328d589346a3c7d2e4c3e1d0b4793c036e0d46ce294b187d92f0cd84",
+    "size":  91793272,
+    "notes":  "Ajusta a ancoragem dos grupos à área de trabalho, incluindo a composição de camadas do Windows 11.\nCorrige o corte do título e adequa o tamanho da tela de primeiros passos à escala do Windows.\nO DeskAssistant local se recolhe durante o acesso remoto. Quando a sessão ocupa os monitores, ele fica na área de notificação e retorna ao minimizar ou sair da janela remota.\n"
 }

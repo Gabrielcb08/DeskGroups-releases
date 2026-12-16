@@ -7,6 +7,12 @@
       "icon": "assistant"
     },
     {
+      "id": "acesso-remoto",
+      "title": "DeskAssistant durante o acesso remoto",
+      "description": "A partir da versão 1.1.6, o botão local se recolhe durante sessões de acesso remoto e reaparece ao voltar para o Windows local.",
+      "icon": "assistant"
+    },
+    {
       "id": "painel-utilidades",
       "title": "Painel de utilidades",
       "description": "Fixe uma barra lateral e organize cartões de agenda, notícias e outras informações do dia a dia.",

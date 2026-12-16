@@ -9,7 +9,7 @@
     {
       "id": "acesso-remoto",
       "title": "DeskAssistant durante o acesso remoto",
-      "description": "A partir da versão 1.1.6, o botão local se recolhe durante sessões de acesso remoto e reaparece ao voltar para o Windows local.",
+      "description": "A partir da versão 1.1.7, o botão local se recolhe durante sessões de acesso remoto e reaparece ao voltar para o Windows local.",
       "icon": "assistant"
     },
     {

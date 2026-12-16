@@ -1,0 +1,52 @@
+{
+  "features": [
+    {
+      "id": "deskassistant",
+      "title": "DeskAssistant",
+      "description": "Busque arquivos e atalhos nos grupos, acione tarefas e defina temporizadores. Use o teclado ou clique em Falar para usar comandos em português.",
+      "icon": "assistant"
+    },
+    {
+      "id": "painel-utilidades",
+      "title": "Painel de utilidades",
+      "description": "Fixe uma barra lateral e organize cartões de agenda, notícias e outras informações do dia a dia.",
+      "icon": "panel"
+    },
+    {
+      "id": "agenda-outlook",
+      "title": "Agenda do Outlook e Microsoft 365",
+      "description": "Conecte sua conta Microsoft e visualize os horários dos próximos compromissos no painel.",
+      "icon": "calendar"
+    },
+    {
+      "id": "grupos-magneticos",
+      "title": "Grupos magnéticos",
+      "description": "Encaixe cartões vizinhos e mova os grupos conectados juntos pela área de trabalho.",
+      "icon": "magnet"
+    },
+    {
+      "id": "temas",
+      "title": "Temas e personalização",
+      "description": "Escolha o tema claro, escuro ou do sistema. Ajuste as cores, a transparência, o arredondamento e a posição dos títulos.",
+      "icon": "theme"
+    },
+    {
+      "id": "primeiros-passos",
+      "title": "Primeiros passos",
+      "description": "Escolha como organizar seus arquivos, ocultar os ícones do Windows e iniciar o DeskGroups ao entrar na sua conta.",
+      "icon": "setup"
+    },
+    {
+      "id": "organizacao",
+      "title": "Organização por categoria",
+      "description": "Classifique atalhos, pastas e arquivos da área de trabalho e desfaça a organização pelo menu da bandeja.",
+      "icon": "grid"
+    },
+    {
+      "id": "atualizacoes",
+      "title": "Atualizações pela bandeja",
+      "description": "Consulte novas versões e instale a atualização do DeskGroups e do assistente pelo aplicativo.",
+      "icon": "update"
+    }
+  ]
+}

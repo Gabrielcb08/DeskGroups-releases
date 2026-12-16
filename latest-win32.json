@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.7",
-    "published":  "2026-12-16T10:39:05Z",
-    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.7/DeskGroups-1.1.7-win32.zip",
-    "sha256":  "b4d4ebf6cdbb7fc10a71f2b4d0ce58baa29bb0b866a855f602cf795f69f34c50",
-    "size":  90649289,
-    "notes":  "Mantém os grupos na área de trabalho do Windows, inclusive ao abrir seletores de arquivos no IBExpert e em outros aplicativos.\nInclui a correção do título dos primeiros passos, a identidade visual renovada do instalador e o recolhimento do DeskAssistant local durante sessões de acesso remoto.\n"
+    "version":  "1.1.8",
+    "published":  "2026-12-16T11:21:03Z",
+    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.8/DeskGroups-1.1.8-win32.zip",
+    "sha256":  "4d3b8c64120779ddad3496bfd122c97df5e7803cf3fdcd08588affe8bf7c714d",
+    "size":  90727713,
+    "notes":  "- Exibe os grupos na área de trabalho da sessão completa de Área de Trabalho Remota do Windows.\n- Adiciona o diagnóstico dos grupos ao menu da bandeja.\n- Atualiza o DeskAssistant junto com o DeskGroups, melhora o recolhimento durante o acesso remoto e aproxima o texto da lupa no campo de busca.\n"
 }

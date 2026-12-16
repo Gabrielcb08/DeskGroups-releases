@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.6",
-    "published":  "2026-12-16T10:30:08Z",
-    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.6/DeskGroups-1.1.6-win32.zip",
-    "sha256":  "8f5695d7c9d9d8e32d7e2aff49e50757d68218c9b8b22f96d4a7f880d989fe4f",
-    "size":  90697931,
-    "notes":  "Ajusta a ancoragem dos grupos à área de trabalho, incluindo a composição de camadas do Windows 11.\nCorrige o corte do título e adequa o tamanho da tela de primeiros passos à escala do Windows.\nO DeskAssistant local se recolhe durante o acesso remoto. Quando a sessão ocupa os monitores, ele fica na área de notificação e retorna ao minimizar ou sair da janela remota.\n"
+    "version":  "1.1.7",
+    "published":  "2026-12-16T10:39:05Z",
+    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.7/DeskGroups-1.1.7-win32.zip",
+    "sha256":  "b4d4ebf6cdbb7fc10a71f2b4d0ce58baa29bb0b866a855f602cf795f69f34c50",
+    "size":  90649289,
+    "notes":  "Mantém os grupos na área de trabalho do Windows, inclusive ao abrir seletores de arquivos no IBExpert e em outros aplicativos.\nInclui a correção do título dos primeiros passos, a identidade visual renovada do instalador e o recolhimento do DeskAssistant local durante sessões de acesso remoto.\n"
 }

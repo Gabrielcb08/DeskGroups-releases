@@ -13,6 +13,12 @@
       "icon": "panel"
     },
     {
+      "id": "notas-rapidas",
+      "title": "Notas rápidas",
+      "description": "Crie um cartão de notas no painel para manter lembretes e pequenas listas à vista.",
+      "icon": "panel"
+    },
+    {
       "id": "agenda-outlook",
       "title": "Agenda do Outlook e Microsoft 365",
       "description": "Conecte sua conta Microsoft e visualize os horários dos próximos compromissos no painel.",

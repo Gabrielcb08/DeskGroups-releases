@@ -9,8 +9,14 @@
     {
       "id": "acesso-remoto",
       "title": "DeskAssistant durante o acesso remoto",
-      "description": "A partir da versão 1.1.7, o botão local se recolhe durante sessões de acesso remoto e reaparece ao voltar para o Windows local.",
+      "description": "O botão local se recolhe durante a conexão remota e reaparece ao voltar para o Windows local. Em tela cheia em todos os monitores, o assistente fica acessível pela bandeja.",
       "icon": "assistant"
+    },
+    {
+      "id": "grupos-area-de-trabalho-remota",
+      "title": "Grupos na Área de Trabalho Remota",
+      "description": "Use os grupos na sessão completa de Área de Trabalho Remota do Windows e abra o diagnóstico pelo menu da bandeja.",
+      "icon": "magnet"
     },
     {
       "id": "painel-utilidades",

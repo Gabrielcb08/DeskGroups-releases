@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.9",
-    "published":  "2026-12-16T16:57:30Z",
-    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.9/DeskGroups-1.1.9-win64.zip",
-    "sha256":  "2ee3d53daa18b55c09073bb3558cb4e61d8fe1785cb2e92fed9891bc280d77eb",
-    "size":  112211163,
-    "notes":  "- Corrige os grupos invisíveis nas sessões completas de Área de Trabalho Remota. Os cartões ficam acima da área de trabalho e abaixo das janelas de aplicativos.\n- Acelera a geração do instalador e do pacote de atualização.\n"
+    "version":  "1.1.10",
+    "published":  "2026-12-16T21:50:46Z",
+    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.10/DeskGroups-1.1.10-win64.zip",
+    "sha256":  "a2ddc08541ec513ab89afa80caad6690f583493ba183375fdaa759fd40c2953e",
+    "size":  112212699,
+    "notes":  "- Restaura o arredondamento dos cartões na Área de Trabalho Remota, incluindo cartões recolhidos e redimensionados.\n- Pinta o cartão inteiro de uma vez para evitar cintilação e quadros incompletos ao passar o mouse.\n- Corrige o carregamento de ícones que ficavam pendentes na fila do Windows.\n"
 }

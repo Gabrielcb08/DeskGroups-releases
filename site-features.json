@@ -15,7 +15,7 @@
     {
       "id": "grupos-area-de-trabalho-remota",
       "title": "Grupos na Área de Trabalho Remota",
-      "description": "Use os grupos na sessão completa de Área de Trabalho Remota do Windows e abra o diagnóstico pelo menu da bandeja.",
+      "description": "Acesse os grupos abaixo das janelas abertas na sessão completa de Área de Trabalho Remota do Windows. O diagnóstico fica no menu da bandeja.",
       "icon": "magnet"
     },
     {

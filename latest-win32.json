@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.10",
-    "published":  "2026-12-16T21:49:47Z",
-    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.10/DeskGroups-1.1.10-win32.zip",
-    "sha256":  "fc1e780ce0d0fd830ab334e32d1f7576a526cf822c2ebbe83260868e5b796421",
-    "size":  110930479,
-    "notes":  "- Restaura o arredondamento dos cartões na Área de Trabalho Remota, incluindo cartões recolhidos e redimensionados.\n- Pinta o cartão inteiro de uma vez para evitar cintilação e quadros incompletos ao passar o mouse.\n- Corrige o carregamento de ícones que ficavam pendentes na fila do Windows.\n"
+    "version":  "1.1.11",
+    "published":  "2026-12-17T11:31:27Z",
+    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.11/DeskGroups-1.1.11-win32.zip",
+    "sha256":  "d23cfc237015ecfad4ffce19860ea9a5d1cad5b5a1c2f86200ec30121ef10402",
+    "size":  112137104,
+    "notes":  "- DeskAssistant com botão compacto animado e encaixe em espaços livres da barra de tarefas. Corrige o pisca-pisca ao alternar janelas ou passar o mouse pelos ícones.\n- Novo menu do DeskAssistant com ícones e ações para distribuir grupos, reiniciar o DeskGroups e restaurar a posição do botão.\n- Notificações de novos compromissos e lembretes 15 minutos antes do início, mesmo com o painel fechado.\n- Painel de utilidades disponível em sessões completas de Área de Trabalho Remota e cantos dos grupos com acabamento mais suave.\n"
 }

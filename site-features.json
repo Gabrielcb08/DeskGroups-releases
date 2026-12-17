@@ -3,7 +3,7 @@
     {
       "id": "deskassistant",
       "title": "DeskAssistant",
-      "description": "Busque arquivos e atalhos nos grupos, acione tarefas e defina temporizadores. Use o teclado ou clique em Falar para usar comandos em português.",
+      "description": "Busque arquivos e atalhos nos grupos, acione tarefas e defina temporizadores. Arraste o botão flutuante compacto para encaixá-lo em um espaço livre da barra de tarefas. Use o teclado ou clique em Falar para dar comandos em português. Clique com o botão direito no botão flutuante para distribuir os grupos, reiniciar o DeskGroups ou restaurar a posição do assistente.",
       "icon": "assistant"
     },
     {
@@ -15,13 +15,13 @@
     {
       "id": "grupos-area-de-trabalho-remota",
       "title": "Grupos na Área de Trabalho Remota",
-      "description": "Use os grupos com cantos arredondados na sessão completa de Área de Trabalho Remota do Windows. O diagnóstico fica no menu da bandeja.",
+      "description": "Use os grupos com cantos arredondados e suaves na sessão completa de Área de Trabalho Remota do Windows. O diagnóstico fica no menu da bandeja.",
       "icon": "magnet"
     },
     {
       "id": "painel-utilidades",
       "title": "Painel de utilidades",
-      "description": "Fixe uma barra lateral e organize cartões de agenda, notícias e outras informações do dia a dia.",
+      "description": "Fixe uma barra lateral com cartões de agenda e notícias também em sessões completas de Área de Trabalho Remota.",
       "icon": "panel"
     },
     {
@@ -34,6 +34,12 @@
       "id": "agenda-outlook",
       "title": "Agenda do Outlook e Microsoft 365",
       "description": "Conecte sua conta Microsoft e visualize os horários dos próximos compromissos no painel.",
+      "icon": "calendar"
+    },
+    {
+      "id": "notificacoes-agenda",
+      "title": "Notificações da agenda",
+      "description": "Receba avisos de novos compromissos e lembretes 15 minutos antes do horário, mesmo com o painel de utilidades fechado.",
       "icon": "calendar"
     },
     {

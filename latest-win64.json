@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.11",
-    "published":  "2026-12-17T11:32:15Z",
-    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.11/DeskGroups-1.1.11-win64.zip",
-    "sha256":  "725baa95654dd81f9798c4154e5088acd769feaa6d5f7e1e9714b1b92cda6217",
-    "size":  113429770,
-    "notes":  "- DeskAssistant com botão compacto animado e encaixe em espaços livres da barra de tarefas. Corrige o pisca-pisca ao alternar janelas ou passar o mouse pelos ícones.\n- Novo menu do DeskAssistant com ícones e ações para distribuir grupos, reiniciar o DeskGroups e restaurar a posição do botão.\n- Notificações de novos compromissos e lembretes 15 minutos antes do início, mesmo com o painel fechado.\n- Painel de utilidades disponível em sessões completas de Área de Trabalho Remota e cantos dos grupos com acabamento mais suave.\n"
+    "version":  "1.1.12",
+    "published":  "2026-12-19T01:47:32Z",
+    "url":  "https://github.com/Gabrielcb08/DeskGroups-releases/releases/download/v1.1.12/DeskGroups-1.1.12-win64.zip",
+    "sha256":  "760c5ae533c5005dc165c329992a7eb2be471ed8b60af73ad6530fe6e0c41753",
+    "size":  113434035,
+    "notes":  "- O botão do DeskAssistant volta direto à posição salva após uma atualização, inclusive quando está encaixado na barra de tarefas.\n- A animação do DeskAssistant também funciona na sessão de Área de Trabalho Remota do Windows.\n- Arraste grupos conectados em conjunto. Ao desagrupar um cartão, mova-o em paralelo sem que ele se conecte de novo acidentalmente.\n- Ao soltar cartões sobre outro grupo, o DeskGroups procura um espaço livre próximo para evitar sobreposição.\n"
 }
